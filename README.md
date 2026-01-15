@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # New Project
 
 ## Overview
@@ -25,3 +26,6 @@ See [SETUP.md](docs/SETUP.md) for setup instructions.
 
 ## License
 TBD
+=======
+# new-project
+>>>>>>> 368e942cd9cb5cad6280d7b999a16f2d27db9fba
